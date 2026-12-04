@@ -23,8 +23,10 @@ The color bands in this header are what got me started.
 
 [![Spotify Wrapped 2026 playlist header, opening Your Top Songs 2026](screenshots/spotify-wrapped-2026.png)](https://open.spotify.com/playlist/37i9dQZEVXgB1M1imijS3i?si=c15c09abe28048c5)
 
+<!-- Spotify embed markup, retained for HTML use.
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i?utm_source=generator&si=b9c25f5f36024cca" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+-->
 
-GitHub’s README renderer doesn’t display iframes. [Open the Spotify player](https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i?utm_source=generator&si=b9c25f5f36024cca) or [open the playlist in Spotify](https://open.spotify.com/playlist/37i9dQZEVXgB1M1imijS3i?si=c15c09abe28048c5).
+[▶ Open the Spotify player](https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i?utm_source=generator&si=b9c25f5f36024cca) or [open the playlist in Spotify](https://open.spotify.com/playlist/37i9dQZEVXgB1M1imijS3i?si=c15c09abe28048c5).
 
 [Changelog](CHANGELOG.md)
