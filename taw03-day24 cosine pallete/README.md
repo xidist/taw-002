@@ -2,7 +2,7 @@
 
 I wanted to figure out how to make the soft rainbow rings in Spotify Wrapped 2026, so I started with one circle in TouchDesigner. The Wrapped header was my visual reference; the cosine palette is how I made my version.
 
-**[▶ Play Your Top Songs 2026](https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i)** · [Spotify Wrapped reference](#spotify-wrapped-2026)
+**[▶ Play Your Top Songs 2026](https://taw03-day24-spotify-wrapped-2026.greenbasket2.chatgpt.site/)** · [Spotify Wrapped reference](#spotify-wrapped-2026)
 
 ![Cyan-centered bullseye and its TouchDesigner node network](screenshots/cyan-center.png)
 
@@ -23,7 +23,7 @@ Open [NewProject.toe](NewProject.toe) in TouchDesigner and inspect `ramp1` → `
 
 The color bands in this header are what got me started.
 
-[![Spotify Wrapped 2026 playlist header, opening Your Top Songs 2026](screenshots/spotify-wrapped-2026.png)](https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i)
+[![Spotify Wrapped 2026 playlist header, opening Your Top Songs 2026](screenshots/spotify-wrapped-2026.png)](https://taw03-day24-spotify-wrapped-2026.greenbasket2.chatgpt.site/)
 
 <!-- Spotify embed markup, retained for HTML use.
 <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZEVXgB1M1imijS3i?utm_source=generator&si=b9c25f5f36024cca" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
