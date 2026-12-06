@@ -24,6 +24,13 @@ void main()
     float tray = 1.0 - smoothstep(-0.002, 0.003, trayDistance);
     float inset = 1.0 - smoothstep(-0.026, -0.012, trayDistance);
     vec3 trayFace = mix(vec3(0.020, 0.049, 0.20), vec3(0.052, 0.22, 0.66), clamp(0.32 + uv.y * 0.52 + noise * 0.16, 0.0, 1.0));
+    // Broad, curved waves travel across the recessed blue tray.
+    float wavePhase = 37.0 * (p.y + 0.26 * p.x) + 2.0 * sin(5.0 * p.x + clock) - 2.0 * clock;
+    float wave = 0.5 + 0.5 * sin(wavePhase);
+    float crest = smoothstep(0.66, 0.98, wave);
+    float trough = 1.0 - smoothstep(0.04, 0.39, wave);
+    trayFace *= 1.0 - 0.40 * trough;
+    trayFace = mix(trayFace, vec3(0.10, 0.44, 0.86), 0.42 * crest);
     vec3 trayRim = mix(vec3(0.036, 0.12, 0.46), vec3(0.115, 0.33, 0.73), uv.y);
     vec3 color = mix(vec3(0.009, 0.012, 0.035), mix(trayRim, trayFace, inset), tray);
 

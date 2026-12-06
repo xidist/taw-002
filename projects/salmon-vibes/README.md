@@ -1,6 +1,6 @@
 # Salmon Vibes
 
-Salmon orange and cream chevrons on a cobalt tray. The Oil Projector Wheels clip moves inside the salmon shape while the chevrons ripple and a diagonal highlight slides across the tray.
+Salmon orange and cream chevrons on a cobalt tray. The Oil Projector Wheels clip moves inside the salmon while the cream chevrons ripple. Slow, curved waves travel through the cobalt tray under a diagonal wrap highlight.
 
 ## Open in TouchDesigner
 
